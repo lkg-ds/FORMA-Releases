@@ -1,44 +1,43 @@
 # Forma
 
-Портативный музыкальный плеер для Windows x64. Слушайте свою коллекцию и музыку из YouTube Music в одном окне.
+A portable music player for Windows x64. Listen to your local library and YouTube Music in one place.
 
-**[Скачать Forma для Windows x64](https://github.com/lkg-ds/FORMA-Releases/releases/latest/download/Forma-Windows-x64.zip)** · [Все версии](https://github.com/lkg-ds/FORMA-Releases/releases)
+**[Download Forma for Windows x64](https://github.com/lkg-ds/FORMA-Releases/releases/latest/download/Forma-Windows-x64.zip)** · [All releases](https://github.com/lkg-ds/FORMA-Releases/releases)
 
-Распакуйте архив целиком и запустите `Forma.exe`. FFmpeg уже в комплекте.
+Extract the entire ZIP and run `Forma.exe`. FFmpeg is included.
 
-## Основное окно · Mycepia
+## Main window · Mycepia
 
-При первом запуске включены тема Mycepia и анимации. В настройках можно выбрать Phosphor или CMYK.
+Forma starts with the Mycepia theme and animations enabled. Switch to Phosphor or CMYK in **Settings → Appearance**.
 
-![Библиотека и обложка альбома в теме Mycepia](screenshots/mycepia.png)
+![The Mycepia theme with album artwork on the left and the music library on the right](screenshots/mycepia.png)
 
-## Тема CMYK
+## CMYK theme
 
-![Тема CMYK с плейлистами слева, библиотекой в центре и обложкой справа](screenshots/cmyk.png)
+![The CMYK theme with playlists on the left, the track list in the center, and album artwork on the right](screenshots/cmyk.png)
 
-## Большое окно
+## Visualizers and custom artwork
 
-Выберите визуализатор и добавьте свою обложку. На скриншоте слева работает Spore Print, справа видна обложка саундтрека.
+Pair a visualizer with your own cover art in the expanded player. Here, Spore Print runs alongside the soundtrack artwork.
 
-![Визуализатор Spore Print и пользовательская обложка](screenshots/visualizer.png)
+![Spore Print visualizer beside custom soundtrack artwork](screenshots/visualizer.png)
 
-## Компактный режим
+## Compact mode
 
-![Компактный плеер с обложкой, управлением и списком треков](screenshots/compact.png)
+![Compact player with album art, playback controls, and a track list](screenshots/compact.png)
 
-## Скачивание музыки
+## Download music
 
-В **Online Music** наведите курсор на трек и нажмите стрелку справа. По умолчанию треки из YouTube Music сохраняются в MP3. Выбрать M4A можно в **Settings → Online Music**.
+In **Online Music**, hover over a track and click the download arrow on the right. YouTube Music downloads default to MP3. To keep the original AAC audio, choose M4A in **Settings → Online Music**.
 
-![Результаты поиска YouTube Music со стрелкой скачивания справа от первого трека](screenshots/downloads.png)
+![YouTube Music search results with the download arrow visible on the first track](screenshots/downloads.png)
 
 ## Discord Rich Presence
 
-Чтобы показывать трек, исполнителя и прогресс воспроизведения в профиле, включите **Settings → Discord Rich Presence → Share the current track on Discord**. В настольном Discord разрешите **Конфиденциальность активности → Публиковать активность**.
+Show the track title, artist, and playback progress on your Discord profile. In Forma, enable **Settings → Discord Rich Presence → Share the current track on Discord**. In the Discord desktop app, turn on **User Settings → Activity Privacy → Share my activity**.
 
-![Карточка «Слушает FORMA» в Discord с треком Pigstep от Lena Raine](screenshots/discord.png)
+![Discord activity card showing Pigstep by Lena Raine and the playback progress](screenshots/discord.png)
 
 ---
 
-[FFmpeg 9.1 Essentials](https://github.com/GyanD/codexffmpeg/releases/tag/9.1) · [Лицензия GPL v3](https://www.gnu.org/licenses/gpl-3.0.html) · [Исходники FFmpeg](https://github.com/lkg-ds/FORMA-Releases/releases/download/v2026.12.31.2/FFmpeg-9.1-74e4393595-source.tar.gz)
-
+[FFmpeg 9.1 Essentials](https://github.com/GyanD/codexffmpeg/releases/tag/9.1) · [GPL v3 license](https://www.gnu.org/licenses/gpl-3.0.html) · [FFmpeg source code](https://github.com/lkg-ds/FORMA-Releases/releases/download/v2026.12.31.2/FFmpeg-9.1-74e4393595-source.tar.gz)

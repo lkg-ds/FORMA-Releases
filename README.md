@@ -18,7 +18,7 @@ Forma starts with the Mycepia theme and animations enabled. Switch to Phosphor o
 
 ## Visualizers and custom artwork
 
-Pair a visualizer with your own cover art in the expanded player. Here, Spore Print runs alongside the soundtrack artwork.
+In fullscreen mode, you can choose a visualizer or add any GIF you like. Forma automatically adjusts GIF playback speed to match the track’s tempo (BPM). You can also use your own cover art!
 
 ![Spore Print visualizer beside custom soundtrack artwork](screenshots/visualizer.png)
 
